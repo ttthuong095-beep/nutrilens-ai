@@ -1,0 +1,13 @@
+{
+  "is_food": true,
+  "image_clear": true,
+  "dish_name": "Cơm tôm luộc, trứng chiên, rau muống luộc",
+  "ingredients": [
+    {"name": "cơm trắng", "grams_min": 300, "grams_max": 360, "visible": true},
+    {"name": "tôm chín", "grams_min": 100, "grams_max": 140, "visible": true},
+    {"name": "trứng gà chiên", "grams_min": 90, "grams_max": 110, "visible": true},
+    {"name": "rau muống luộc", "grams_min": 120, "grams_max": 160, "visible": true},
+    {"name": "dầu ăn", "grams_min": 5, "grams_max": 15, "visible": false},
+    {"name": "nước mắm", "grams_min": 10, "grams_max": 20, "visible": false}
+  ]
+}
