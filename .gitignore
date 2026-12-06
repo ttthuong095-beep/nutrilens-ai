@@ -1,1 +1,9 @@
+# Khóa API: không bao giờ đưa lên GitHub
+.streamlit/secrets.toml
 
+# Môi trường và file tạm
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
