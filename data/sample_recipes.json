@@ -1,0 +1,103 @@
+{
+  "fridge": ["trứng", "cà chua", "đậu hũ", "thịt heo xay", "hành lá"],
+  "not_food": [],
+  "assumptions": [
+    "Chưa ghi số lượng: coi 1 quả trứng ≈ 50 g, 1 quả cà chua ≈ 100 g."
+  ],
+  "recipes": [
+    {
+      "name": "Đậu hũ sốt cà chua",
+      "ingredients": [
+        {"name": "đậu hũ", "grams": 300},
+        {"name": "cà chua", "grams": 200},
+        {"name": "hành lá", "grams": 10},
+        {"name": "dầu ăn", "grams": 10},
+        {"name": "nước mắm", "grams": 10},
+        {"name": "đường", "grams": 5}
+      ],
+      "steps": [
+        "Cắt đậu hũ thành miếng vuông, cắt cà chua múi cau.",
+        "Áp chảo đậu hũ với một ít dầu cho vàng mặt.",
+        "Xào cà chua đến khi mềm, nêm nước mắm và đường.",
+        "Cho đậu hũ vào, thêm chút nước, đun nhỏ lửa 5 phút.",
+        "Rắc hành lá rồi tắt bếp."
+      ],
+      "time_minutes": 20,
+      "servings": 2
+    },
+    {
+      "name": "Trứng chiên thịt băm",
+      "ingredients": [
+        {"name": "trứng gà", "grams": 150},
+        {"name": "thịt heo xay", "grams": 100},
+        {"name": "hành lá", "grams": 10},
+        {"name": "dầu ăn", "grams": 10},
+        {"name": "nước mắm", "grams": 5}
+      ],
+      "steps": [
+        "Đập trứng vào tô, cho thịt xay, hành lá cắt nhỏ và nước mắm, đánh đều.",
+        "Làm nóng chảo với dầu.",
+        "Đổ hỗn hợp vào, chiên lửa vừa đến khi vàng mặt dưới.",
+        "Lật trứng, chiên thêm đến khi thịt chín hẳn."
+      ],
+      "time_minutes": 15,
+      "servings": 2
+    },
+    {
+      "name": "Canh cà chua trứng",
+      "ingredients": [
+        {"name": "cà chua", "grams": 200},
+        {"name": "trứng gà", "grams": 100},
+        {"name": "hành lá", "grams": 10},
+        {"name": "nước lọc", "grams": 600},
+        {"name": "dầu ăn", "grams": 5},
+        {"name": "muối", "grams": 3}
+      ],
+      "steps": [
+        "Xào sơ cà chua với dầu và muối.",
+        "Thêm nước, đun sôi 5 phút.",
+        "Đánh tan trứng, rót từ từ vào nồi và khuấy nhẹ.",
+        "Cho hành lá, tắt bếp."
+      ],
+      "time_minutes": 15,
+      "servings": 2
+    },
+    {
+      "name": "Đậu hũ nhồi thịt sốt cà",
+      "ingredients": [
+        {"name": "đậu hũ", "grams": 300},
+        {"name": "thịt heo xay", "grams": 150},
+        {"name": "cà chua", "grams": 200},
+        {"name": "dầu ăn", "grams": 15},
+        {"name": "nước mắm", "grams": 10},
+        {"name": "đường", "grams": 5}
+      ],
+      "steps": [
+        "Cắt đậu hũ miếng lớn, khoét nhẹ phần giữa.",
+        "Nhồi thịt xay đã ướp vào đậu.",
+        "Chiên vàng các mặt.",
+        "Nấu sốt cà chua, cho đậu vào rim đến khi thịt chín."
+      ],
+      "time_minutes": 45,
+      "servings": 2
+    },
+    {
+      "name": "Cơm chiên trứng thịt băm",
+      "ingredients": [
+        {"name": "cơm trắng", "grams": 500},
+        {"name": "trứng gà", "grams": 100},
+        {"name": "thịt heo xay", "grams": 150},
+        {"name": "hành lá", "grams": 20},
+        {"name": "dầu ăn", "grams": 30}
+      ],
+      "steps": [
+        "Xào thịt xay cho chín.",
+        "Chiên trứng, đảo vụn.",
+        "Cho cơm vào đảo đều tay trên lửa lớn.",
+        "Trộn thịt, trứng và hành lá, nêm vừa ăn."
+      ],
+      "time_minutes": 25,
+      "servings": 2
+    }
+  ]
+}
